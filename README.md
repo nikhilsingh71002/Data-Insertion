@@ -15,4 +15,4 @@ The publisher table will be populated with meaningful and consistent data.
 Missing values will be handled using NULL or updated appropriately.
 Unwanted or inconsistent rows will be removed.
 
-Data Insertion and Handling Nulls(Task2).sql - SQL DML to handling nulls and data insertion in Publisher table.
+Data Insertion(Task2).sql - SQL DML to handling nulls and data insertion in Publisher table.
